@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#102f38;--teal:#006659;--line:#cddedb}
+body{margin:auto;max-width:55rem;padding:0 clamp(1.25rem,5vw,3rem);background:#fcfdfb;color:var(--ink);font:1.04rem/1.72 system-ui,sans-serif}
+header,nav,.brand,footer{display:flex;align-items:center;flex-wrap:wrap;gap:1.35rem}
+header,footer{padding:1.4rem 0;font-size:.93rem;border-bottom:1px solid var(--line);justify-content:space-between}
+a{color:var(--teal);text-underline-offset:.2em}
+.brand{font-size:1.35rem;line-height:1;font-weight:730;gap:.6rem;letter-spacing:-.04em}
+.brand span{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--teal);color:white;font-size:1.45rem}
+header a{color:var(--ink);text-decoration:none}
+[aria-current],a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;color:var(--teal)}
+main{padding:clamp(2.2rem,7vw,5rem) 0 3rem;max-width:44rem}
+.tag{font-size:.82rem;letter-spacing:.12em;font-weight:680;text-transform:uppercase;color:var(--teal);margin:0}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.12;letter-spacing:-.045em;text-wrap:balance;margin:1.1rem 0}
+.intro{font-size:clamp(1.1rem,2.7vw,1.32rem);line-height:1.55;color:#385961;margin:0 0 2rem}
+article{border-top:1px solid var(--line)}
+h2{font-size:1.35rem;line-height:1.4;margin:2rem 0 .65rem;letter-spacing:-.025em}
+p{margin:0 0 1rem}
+footer{border-top:1px solid var(--line);border-bottom:0;justify-content:start;margin-bottom:1rem}
+footer span{margin-right:auto}
+@media(max-width:36rem){header{gap:1.2rem}nav,footer{font-size:.86rem;gap:.85rem}footer span{width:100%}}
